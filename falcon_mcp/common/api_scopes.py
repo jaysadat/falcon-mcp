@@ -87,6 +87,18 @@ API_SCOPE_REQUIREMENTS = {
     "StartSearchV1": ["NGSIEM:write"],
     "GetSearchStatusV1": ["NGSIEM:read"],
     "StopSearchV1": ["NGSIEM:write"],
+    # Falcon Workflows operations
+    "workflows_list_activities": ["Workflow:read"],
+    "workflows_list_triggers": ["Workflow:read"],
+    "workflows_search_definitions": ["Workflow:read"],
+    "workflows_export_definition": ["Workflow:read"],
+    "workflows_list_executions": ["Workflow:read"],
+    "workflows_get_execution": ["Workflow:read"],
+    "workflows_validate_import": ["Workflow:write"],
+    "workflows_import_definition": ["Workflow:write"],
+    "workflows_set_definition_enabled": ["Workflow:write"],
+    "workflows_mock_execute": ["Workflow:read"],
+    "workflows_execute": ["Workflow:write"],
     # Real Time Response operations
     "RTR_ListAllSessions": ["Real time response:read"],
     "RTR_ListSessions": ["Real time response:read"],

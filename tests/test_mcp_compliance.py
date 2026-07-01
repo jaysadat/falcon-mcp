@@ -85,6 +85,13 @@ MUTATING_TOOL_ALLOWLIST: set[str] = {
     "falcon_set_policy_precedence",
     # detections module
     "falcon_update_detections",
+    # workflows module
+    "falcon_workflows_validate_import",
+    "falcon_workflows_import_definition",
+    "falcon_workflows_enable_definition",
+    "falcon_workflows_disable_definition",
+    "falcon_workflows_mock_execute",
+    "falcon_workflows_execute",
 }
 
 RESOURCE_URI_PATTERN = re.compile(r"^falcon://[a-z0-9-]+(/[a-z0-9-]+)+/[a-z]+-guide$")
